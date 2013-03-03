@@ -1,1 +1,2 @@
-Welcome to the CSVeed wiki!
+# [Annotations](https://github.com/robert-bor/CSVeed/wiki/Annotations)
+Bean classes can be annotated with the CSVeed Annotations. CSVeed will use those annotations to parse the CSV file, convert the found tokens into lines, and convert those lines into Beans.
