@@ -46,6 +46,22 @@ The following parse instructions are available:
 
 
 ##Use header
+Suppose your CSV file does not have a header:
+
+```
+    "line 1";1
+    "line 2";2
+    "line 3";3
+```
+
+You need to disable useHeader in @CsvFile:
+
+```java
+    @CsvFile(useHeader = false)
+    public class Bean {
+```
+
+Note: it is now impossible to use ColumnNameMapping, since there is no header to supply the column names.
 
 ##Start row
 
