@@ -36,6 +36,8 @@ Design goal: _an intuitive way of defining parsing and mapping instructions dire
 
 [Annotations](https://github.com/robert-bor/CSVeed/wiki/Annotations) have a big advantage of the declarative model, which is that the elements they describe are hard-coupled with the instruction. The declarative model on the other hand, is a soft-coupling, more prone to failure, such as name changes that go unnoticed. 
 
+Annotations and the declarative model are mirrored, so that everything that can be declared with annotations can also be declared programmatically and vice versa.
+
 #Design choices
 * **different quote/escape symbols**; 
 * **leading/trailing spaces**; 
