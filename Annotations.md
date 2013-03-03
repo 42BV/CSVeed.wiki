@@ -12,7 +12,7 @@ For the annotations to work, the Bean class must be passed to CsvReader:
 ```
 
 #CsvFile
-Contains the generic instructions for parsing the CSV file and converting to Rows and Beans. The following settings are supported by CsvFile:
+This annotation is set on the Bean class. Contains the generic instructions for parsing the CSV file and converting to Rows and Beans. The following settings are supported by CsvFile:
 * **parse instructions**; escape, quote, separator, end-of-line and comment -- this determines what your CSV file looks like
 * **use header**; whether the CSV file contains a header and must be read as such. Using the header is essential for employing the ColumnNameMapping strategy.
 * **start row**; the line from where to start reading the CSV file, zero-based
@@ -155,6 +155,16 @@ Will lead to the following index:
 Note that the key 'creditrating' is all lower-case. Property-names are all lower-cased before storing them in the index. Lookups will also be done with lookup keys that are first lower-cased. Therefore ColumnNameMapper is case-insensitive.
 
 #CsvCell
+This annotation is set on a Bean property. @CsvCell offers three tools:
+* **columnIndex**; maps a column index to this Bean property
+* **columnName**; maps a column name to this Bean property
+* **required**; when this value is true, the content of the cell must be not empty
+
+##columnIndex
+
+##columnName
+
+##required
 
 #CsvIgnore
 
