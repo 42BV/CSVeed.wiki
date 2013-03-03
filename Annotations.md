@@ -81,6 +81,31 @@ If you are in the lucky position that you can identify the exact start row, you 
 ```
 
 ##Skip lines
+There are two skip instructions:
+* **skip empty lines**; it can be useful to convert empty lines into single-column rows. By default empty lines will be skipped. 
+* **skip comment lines**; it can be useful to disable the skipping of comment lines when the comment symbol can be a legitimate symbol in your CSV file. By default comment lines will be skipped.
+
+Example of a file where you may want to include empty lines:
+
+```
+    Alpha
+
+    Beta
+    Gamma
+``` 
+
+Example of a file where you may want to ignore comments:
+
+```
+    issue number; description
+    #12;Some error somewhere
+    #31;NPE
+```
+
+```java
+    @CsvFile(skipCommentLines = false, skipEmptyLines = false)
+    public class Bean {
+```
 
 ##Mapping strategy
 
