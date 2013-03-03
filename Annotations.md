@@ -26,7 +26,7 @@ Assume the following CSV:
 The Bean header can be annotated as follows:
 
 ```java
-    @CsvFile(comment = '%', quote='\'', escape='\\\\', separator=',', skipCommentLines = true)
+    @CsvFile(comment = '%', quote='\\'', escape='\\\\', separator=',', skipCommentLines = true)
     public class Bean {
 ```
 
