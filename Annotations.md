@@ -89,10 +89,10 @@ Example of a file where you may want to include empty lines:
 
 ```
     Alpha
-
+    
     Beta
     Gamma
-``` 
+```
 
 Example of a file where you may want to ignore comments:
 
