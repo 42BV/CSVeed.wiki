@@ -5,6 +5,12 @@ CSVeed currently has the following annotations:
 * **CsvDate**; allows a custom date format to be applied to a property
 * **CsvConverter**; set a custom [PropertyEditor](http://docs.oracle.com/javase/1.5.0/docs/api/java/beans/PropertyEditorSupport.html) to be applied to a property
 
+For the annotations to work, the Bean class must be passed to CsvReader:
+
+```java
+    CsvReader<Bean> csvReader = new CsvReaderImpl<Bean>(reader, Bean.class);
+```
+
 #CsvFile
 Contains the generic instructions for parsing the CSV file and converting to Rows and Beans. The following settings are supported by CsvFile:
 * **parse instructions**; escape, quote, separator, end-of-line and comment -- this determines what your CSV file looks like
@@ -13,7 +19,8 @@ Contains the generic instructions for parsing the CSV file and converting to Row
 * **skip lines**; both empty and comment lines and whether they must be ignored or parse must be attempted
 * **mapping strategy**; by default this will be ColumnIndexMapping, which maps to Bean properties on the basis of the column index. Alternatively, this could be ColumnNameMapping, which maps to Bean properties on the basis of the name of the column (ie, the header name).
 
-Assume the following CSV:
+##Parse instructions
+Parse instructions help CsvReader to read and interpret the CSV file. Assume the following CSV:
 
 ```
     first name, surname, street, city, trademark
@@ -29,6 +36,15 @@ The Bean header can be annotated as follows:
     @CsvFile(comment = '%', quote='\\'', escape='\\\\', separator=',', skipCommentLines = true)
     public class Bean {
 ```
+
+##Use header
+
+##Start row
+
+##Skip lines
+
+##Mapping strategy
+
 
 #CsvCell
 
