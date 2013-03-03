@@ -102,13 +102,17 @@ Example of a file where you may want to ignore comments:
     #31;NPE
 ```
 
+In these cases, make sure to instruct @CsvFile properly:
+
 ```java
     @CsvFile(skipCommentLines = false, skipEmptyLines = false)
     public class Bean {
 ```
 
 ##Mapping strategy
-
+For converting Rows to Beans, this is the most important setting of @CsvFile. There are two mapping strategies currently supported:
+* **ColumnIndexMapper**; maps cells based on their column index to Bean properties
+* **ColumnNameMapper**; maps cells based on their column name (ie, header name) to Bean properties
 
 #CsvCell
 
