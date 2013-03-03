@@ -218,6 +218,21 @@ Exception in thread "main" nl.tweeenveertig.csveed.report.CsvException: Bean pro
 ```
 
 #CsvIgnore
+Marking Bean properties to be ignored, means they will not be automatically picked up for indexing, neither for ColumnIndexMapper, nor for ColumnNameMapper. The Bean property will be completely ignored. 
+
+```java
+    private String name;
+    @CsvIgnore
+    private Date birthdate;
+    private Integer creditRating;
+```
+
+Will lead to the following index:
+
+```
+   0 -> name
+   1 -> creditRating
+```
 
 #CsvDate
 
