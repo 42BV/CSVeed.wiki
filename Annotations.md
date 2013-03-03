@@ -213,7 +213,7 @@ This will result in the following error:
 
 ```
 Exception in thread "main" nl.tweeenveertig.csveed.report.CsvException: Bean property "street" is required and may not be empty or null
-2: 'Albert', 'Einstein', '', 'Berlin', '\'E=mc2\''[EOF]
+2: 'Albert', 'Einstein', '', 'Berlin', '\\'E=mc2\\''[EOF]
 2:                         ^                           
 ```
 
