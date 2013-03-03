@@ -4,3 +4,14 @@ The basic architecture consists of four layers, which correspond with the packag
 * **row**; layer responsible for translating tokens to lines and lines to headers and rows.
 * **token**; layer responsible for parsing the CSV file one symbol at a time and translating those to tokens and lines. 
 
+#api
+Design goal: _a single Facade for interacting with the underlying layers, intuitive in usage and operation_
+
+#bean
+Design goal: _user-friendly (ie, low-maintenance for user) way of converting CSV rows into Beans_
+
+#row
+Design goal: _collecting headers and rows, while maintaining links to the original line text for later reference_
+
+#token
+Design goal: _most versatile and effective way of tokenizing CSV files, without forward reading, one symbol at a time_
