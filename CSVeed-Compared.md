@@ -24,11 +24,17 @@ Flatpack is obviously a lot more than just CSV handling, which a glance at the w
 
 Flatpack can be a bit mean by failing silently. You will have to check the errors logs, because situations can become very nasty by its apparent willingness to gobble it all. 
 
-Though the project has Maven Central entries, it is outdated (last update: 2008) and offers no support for Bean conversion.
+I dislike how you are forced to read the entire file in a DataSet and then have to iterate over that set. 
+
+Though the project has Maven Central entries (albeit without source), it is outdated (last update: 2008) and offers no support for Bean conversion. The documentation of the project is quite good.
 
 ##[JavaCSV](http://sourceforge.net/projects/javacsv/)
+The first thing that is noteworthy about this library is that it has only two classes; CsvReader and CsvWriter. The ease of its interface is clamored and has been a huge incentive for me to add the Facade layer to CSVeed.
+
+The project has releases in Maven Central, although without source. The process lets you read a line one by one, there seems to be no way to get them all at once. There is no support for bean conversion. Documentation is somewhat poor since the website seems to have been used for another purpose as well.
 
 ##[opencsv](http://opencsv.sourceforge.net/)
+
 
 ##[Super CSV](http://supercsv.sourceforge.net/)
 
