@@ -243,11 +243,33 @@ Converting to java.util.Date from String brings it owns challenges. This annotat
     Jill;03-11-2013
 ```
 
+So the date format is day-month-year, or "dd-MM-yyyy".
+
 ```java
     @CsvDate(format = "dd-MM-yyyy")
     private String date;
 ```
 
-Be sure to check the docs on Java's Core API [SimpleDateFormat](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html) for a better understanding of the syntax involved.
+Be sure to check the docs on Java SDK's [SimpleDateFormat](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html) for a better understanding of the syntax involved.
 
 #CsvConverter
+It is conceivable that you bring your own String-to-property conversion wishes into the game, which is why this annotation exists. First make sure that you create or supply your converter, based on the [PropertyEditor](http://docs.oracle.com/javase/6/docs/api/java/beans/PropertyEditor.html) class of the Java SDK.
+
+If you want to create your own PropertyEditor, you are well advised to make use of [PropertyEditorSupport](http://docs.oracle.com/javase/6/docs/api/java/beans/PropertyEditorSupport.html), which leaves you only the essentials to implement:
+
+```java
+    public class BeanSimplePropertyEditor extends PropertyEditorSupport {
+    
+        public String getAsText() {
+            return ((BeanSimple)getValue()).getName();
+        }
+    
+        public void setAsText(String text) {
+            BeanSimple bean = new BeanSimple();
+            bean.setName(text);
+            setValue(bean);
+        }
+    }
+```
+
+As you can see, it is basically a matter of supplying a way to go from String to a Class and vice versa. Nothing much to it, really.
