@@ -235,5 +235,19 @@ Will lead to the following index:
 ```
 
 #CsvDate
+Converting to java.util.Date from String brings it owns challenges. This annotation lets you determine the date format to employ. The default format that will be used is "yyyy-MM-dd" (for example: 2013-02-28), the date format that also sorts very well.
+
+```
+    name;date
+    Jane;21-03-2011
+    Jill;03-11-2013
+```
+
+```java
+    @CsvDate(format = "dd-MM-yyyy")
+    private String date;
+```
+
+Be sure to check the docs on Java's Core API [SimpleDateFormat](http://docs.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html) for a better understanding of the syntax involved.
 
 #CsvConverter
