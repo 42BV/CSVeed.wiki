@@ -9,6 +9,13 @@ I have taken a look at the following Java CSV libraries:
 * **[jcsv](http://code.google.com/p/jcsv/)**; Csv parser experimenting with annotations
 
 ##[Commons CSV](http://commons.apache.org/sandbox/csv/)
+Apache Commons CSV set out with a noble goal
+
+> There are three pre-existing BSD compatible CSV parsers which this component will hopefully make redundant
+
+The project is still in the sandbox phase and has no releases in Maven Central yet. Given the time that has passed, it is doubtful it will ever grow to see its goal fulfilled. JARs have to be manually retrieved and added to the Maven dependencies.
+
+Its primary focus is on the tokenizing process at which it excels. There is no support for Bean conversions. The documentation is extremely poor and mostly outdated, although the project is still being maintained.
 
 ##[Flatpack](http://flatpack.sourceforge.net/)
 
