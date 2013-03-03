@@ -115,9 +115,9 @@ For converting Rows to Beans, this is the most important setting of @CsvFile. Th
 * **ColumnNameMapper**; maps cells based on their column name (ie, header name) to Bean properties
 
 ###ColumnIndexMapper
-**The default strategy to employ if none is passed.** Cells will be mapped to Bean properties by their column index. Where no instructions are passed to a property (using @CsvCell), CSVeed will take the declared order of the property and use that order to self-assemble the index.
+**The default strategy to employ if none is passed.** Cells will be mapped to Bean properties by their column index. When no instructions are passed to a property (using @CsvCell#columnIndex), CSVeed will take the declared order of the property and use that order to self-assemble the index.
 
-The following bean properties (assuming they have public getters and setters):
+The following Bean properties (assuming they have public getters and setters):
 
 ```java
     private String name;
@@ -134,7 +134,25 @@ Will lead to the following index:
 ```
 
 ###ColumnNameMapper
+Cells will be mapped to Bean properties by their column name (ie, header name). When no instructions are passed to a property (using @CsvCell#columnName), CSVeed will take the property name and use that to self-assemble the index.
 
+The following Bean properties (assuming public getters/setters):
+
+```java
+    private String name;
+    private Date birthdate;
+    private Integer creditRating;
+```
+
+Will lead to the following index:
+
+```
+    name -> name
+    birthdate -> birthdate
+    creditrating -> creditRating
+```
+
+Note that the key 'creditrating' is all lower-case. Property-names are all lower-cased before storing them in the index. Lookups will also be done with lookup keys that are first lower-cased. Therefore ColumnNameMapper is case-insensitive.
 
 #CsvCell
 
