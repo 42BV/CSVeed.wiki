@@ -194,6 +194,28 @@ It is possible to set up your own mapping for ColumnNameMapper, which is especia
 ```
 
 ##required
+Although validation is not the providence of CSVeed, this annotation does a little bit to help you along. When Bean properties are marked as required and they are found to be null or "", an exception will be thrown.
+
+```
+    first name, surname, street, city, trademark
+    'Stephen', 'Hawking', '110th Avenue', 'New York', 'History of the \\'Universe\\''
+    'Albert', 'Einstein', '', 'Berlin', '\\'E=mc2\\''
+```
+
+Note how Einstein's street cell is empty.
+
+```java
+    @CsvCell(required = true)
+    private String street;
+```
+
+This will result in the following error:
+
+```
+Exception in thread "main" nl.tweeenveertig.csveed.report.CsvException: Bean property "street" is required and may not be empty or null
+2: 'Albert', 'Einstein', '', 'Berlin', '\'E=mc2\''[EOF]
+2:                         ^                           
+```
 
 #CsvIgnore
 
