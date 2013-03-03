@@ -14,6 +14,8 @@ Design goal: _a single Facade for interacting with the underlying layers, intuit
 ##bean
 Design goal: _user-friendly (ie, low-maintenance for user) way of converting CSV rows into Beans_
 
+This is where Rows are converted to Beans. This process makes use of the original Mapping strategy, which is either column index or column name based. All mappable cells are converted to the Bean using [PropertyEditors](http://docs.oracle.com/javase/6/docs/api/java/beans/PropertyEditor.html).
+
 ##row
 Design goal: _collecting headers and rows, while maintaining links to the original line text for later reference_
 
@@ -22,6 +24,8 @@ Lines are read in their bare form. When headers are used, the first read line wi
 Whenever a line is read in the row layer, it is stored together with information on its original CSV line. This information contains two important aspects:
 * start and end of columns
 * non-printable characters made printable
+
+Users can directly read Rows, with their Header and extra information.
 
 ##token
 Design goal: _most versatile and effective way of tokenizing CSV files, without forward reading, one symbol at a time_
@@ -43,3 +47,5 @@ Annotations and the declarative model are mirrored, so that everything that can 
 #Design choices
 * **different quote/escape symbols**; 
 * **leading/trailing spaces**; 
+* **Spring**; 
+* **CsvWriter**; 
