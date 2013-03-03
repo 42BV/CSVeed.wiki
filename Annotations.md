@@ -33,9 +33,17 @@ Parse instructions help CsvReader to read and interpret the CSV file. Assume the
 The Bean header can be annotated as follows:
 
 ```java
-    @CsvFile(comment = '%', quote='\\'', escape='\\\\', separator=',', skipCommentLines = true)
+    @CsvFile(comment = '%', quote='\\'', escape='\\\\', separator=',')
     public class Bean {
 ```
+
+The following parse instructions are available:
+* **separator**; the character used to separate two cells. This is usually a ';' (northern Europe, also the default), ',' (USA), tab symbol or a pipe '|'. Default is ';'.
+* **quote**; the character used to signal the start and the end of a cell. Within a cell thus delimited, it is possible to have newlines and use the quote symbol, if escaped. Default is '"'.
+* **escape**; the character used to escape a quote symbol within a quoted field. This one is contentious, since [RFC 4180](http://www.ietf.org/rfc/rfc4180.txt) states that the escape symbol is the same as the quote symbol, so you use them twice to have one. Sometimes, it is desirable to have a custom escape character, which you can set here. Default is '"'.
+* **end of line**; a number of characters indicating when the end of a line has been reached. Default is '\\r' and '\\n'
+* **comment**; if a line starts with the comment character, it is assumed to be a comment line. Only used if skip comments is true (default). Default is '#'. 
+
 
 ##Use header
 
