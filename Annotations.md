@@ -161,6 +161,21 @@ This annotation is set on a Bean property. @CsvCell offers three tools:
 * **required**; when this value is true, the content of the cell must be not empty
 
 ##columnIndex
+When not all columns in a CSV file are needed, columnIndex may be of great help. We have a CSV file here with multiple columns and no headers:
+
+```
+    L1C1;L1C2;L1C3;L1C4;valuable info 1;l1C6
+    L2C1;L2C2;L2C3;L2C4;valuable info 2;l2C6
+```
+
+The Bean property can now be annotated as follows:
+
+```java
+    @CsvCell(columnIndex = 4)
+    private String valuableInfo;
+```
+
+Note that the columnIndex works zero-based. Also note that Bean properties following valuableInfo will use the set columnIndex as their starting point. In other words, the next property will automatically have index column 5 mapped to itself.
 
 ##columnName
 
