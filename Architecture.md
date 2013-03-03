@@ -11,6 +11,8 @@ Furthermore, there are two auxiliary packages:
 ##api
 Design goal: _a single Facade for interacting with the underlying layers, intuitive in usage and operation_
 
+CsvReader joins both BeanReader and LineReader, and their respective instructions classes in a single class. Developers making use of the Facade now only have to deal with one class to drive the process.
+
 ##bean
 Design goal: _user-friendly (ie, low-maintenance for user) way of converting CSV rows into Beans_
 
@@ -53,3 +55,5 @@ Annotations and the declarative model are mirrored, so that everything that can 
 * **leading/trailing spaces**; 
 * **Spring**; 
 * **CsvWriter**; 
+* **Facade**; 
+
