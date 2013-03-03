@@ -25,7 +25,17 @@ The tokenizer is made on a state machine. The state machine gets one symbol at t
 ##report
 Design goal: _ability to trace back errors on a property to the original cell in the CSV line, even after the conversion process has taken place_
 
+Whenever a line is read in the row layer, it is stored together with information on its original CSV line. This information contains two important aspects:
+* start and end of columns
+* non-printable characters made printable
+
+When an error occurs, the exception can be fed with exact details on the position of the cell in the CSV line, meaning that lines can be printed showing precisely the location of the error.
+
 ##annotations
 Design goal: _an intuitive way of defining parsing and mapping instructions directly associated with the Bean class and properties_
 
+[Annotations](https://github.com/robert-bor/CSVeed/wiki/Annotations) have a big advantage of the declarative model, which is that the elements they describe are hard-coupled with the instruction. The declarative model on the other hand, is a soft-coupling, more prone to failure, such as name changes that go unnoticed. 
+
 #Design choices
+* **different quote/escape symbols**; 
+* **leading/trailing spaces**; 
