@@ -20,13 +20,13 @@ Assume the following CSV:
     % First a line on mr Hawking
     'Stephen', 'Hawking', '110th Avenue', 'New York', 'History of the \\'Universe\\''
     % Then on mr Einstein
-    'Albert', 'Einstein', 'Leipzigerstrasse', 'Berlin', '\'E=mc2\''
+    'Albert', 'Einstein', 'Leipzigerstrasse', 'Berlin', '\\'E=mc2\\''
 ```
 
 The Bean header can be annotated as follows:
 
 ```java
-    @CsvFile(comment = '%', quote='\'', escape='\\', separator=',', skipCommentLines = true)
+    @CsvFile(comment = '%', quote='\'', escape='\\\\', separator=',', skipCommentLines = true)
     public class Bean {
 ```
 
