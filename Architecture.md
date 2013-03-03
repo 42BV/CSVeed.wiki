@@ -14,7 +14,11 @@ Design goal: _a single Facade for interacting with the underlying layers, intuit
 ##bean
 Design goal: _user-friendly (ie, low-maintenance for user) way of converting CSV rows into Beans_
 
-This is where Rows are converted to Beans. This process makes use of the original Mapping strategy, which is either column index or column name based. All mappable cells are converted to the Bean using [PropertyEditors](http://docs.oracle.com/javase/6/docs/api/java/beans/PropertyEditor.html).
+This is where Rows are converted to Beans. This process makes use of the original Mapping strategy, which is either column index or column name based:
+* column index mapping; used by default, executed by the ColumnIndexMapper. Maps found cells to Bean properties by their index of the column in the CSV file. 
+* column name mapping; executed by the ColumnNameMapper. Maps found cells to Bean properties by the header name of the column in the CSV file.
+
+All mappable cells are converted to the Bean property using [PropertyEditors](http://docs.oracle.com/javase/6/docs/api/java/beans/PropertyEditor.html). Custom PropertyEditors can be used as well.
 
 ##row
 Design goal: _collecting headers and rows, while maintaining links to the original line text for later reference_
