@@ -7,11 +7,11 @@ CSVeed currently has the following annotations:
 
 #CsvFile
 Contains the generic instructions for parsing the CSV file and converting to Rows and Beans. The following settings are supported by CsvFile:
-* parse instructions; escape, quote, separator, end-of-line and comment -- this determines what your CSV file looks like
-* use header; whether the CSV file contains a header and must be read as such
-* start row; the line from where to start reading the CSV file, zero-based
-* skip lines; both empty and comment lines and whether they must be ignored or parse must be attempted
-* mapping strategy; by default this will be ColumnIndexMapping, which maps to Bean properties on the basis of the column index. Alternatively, this could be ColumnNameMapping, which maps to Bean properties on the basis of the name of the column (ie, the header name).
+* **parse instructions**; escape, quote, separator, end-of-line and comment -- this determines what your CSV file looks like
+* **use header**; whether the CSV file contains a header and must be read as such. Using the header is essential for employing the ColumnNameMapping strategy.
+* **start row**; the line from where to start reading the CSV file, zero-based
+* **skip lines**; both empty and comment lines and whether they must be ignored or parse must be attempted
+* **mapping strategy**; by default this will be ColumnIndexMapping, which maps to Bean properties on the basis of the column index. Alternatively, this could be ColumnNameMapping, which maps to Bean properties on the basis of the name of the column (ie, the header name).
 
 Assume the following CSV:
 
