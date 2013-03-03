@@ -178,6 +178,20 @@ The Bean property can now be annotated as follows:
 Note that the columnIndex works zero-based. Also note that Bean properties following valuableInfo will use the set columnIndex as their starting point. In other words, the next property will automatically have index column 5 mapped to itself.
 
 ##columnName
+It is possible to set up your own mapping for ColumnNameMapper, which is especially useful if the CSV header tends to be verbose, contains lots of special characters or has a name which you do not want to reuse, ie have names that translate badly to property names:
+
+```
+    the first column; my my, how verbose; isn't it?
+```
+
+```java
+    @CsvCell(columnName = "the first column")
+    private String first;
+    @CsvCell(columnName = "my my, how verbose")
+    private String second;
+    @CsvCell(columnName = "isn't it?")
+    private String third;
+```
 
 ##required
 
