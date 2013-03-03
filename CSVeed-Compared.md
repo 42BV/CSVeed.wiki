@@ -8,6 +8,8 @@ I have taken a look at the following Java CSV libraries:
 * **[Super CSV](http://supercsv.sourceforge.net/)**; extensively details Csv-to-Bean transformer 
 * **[jcsv](http://code.google.com/p/jcsv/)**; Csv parser experimenting with annotations
 
+I checked out all the documentation and sites I could find on the tooling. After that I downloaded the latest know versions of the libraries and proceeded to run a couple of tests against them. The combination of these two activities gave me a pretty good feeling of the quality of the products. Enough to make a quality appraisal on each of them.
+
 ##[Commons CSV](http://commons.apache.org/sandbox/csv/)
 Apache Commons CSV set out with a noble goal:
 
