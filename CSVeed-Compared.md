@@ -34,7 +34,13 @@ The first thing that is noteworthy about this library is that it has only two cl
 The project has releases in Maven Central, although without source. The process lets you read a line one by one, there seems to be no way to get them all at once. There is no support for bean conversion. Documentation is somewhat poor since the website seems to have been used for another purpose as well.
 
 ##[opencsv](http://opencsv.sourceforge.net/)
+Adorable statement in the author's blog:
 
+> For reasons I’ll never understand, my little Apache2 open source CSV parser, opencsv has recently trucked through the 20,000 download mark. 
+
+And understandably so. The library was far ahead of its time with rudimentary Bean conversion support. The coupling is slightly tedious, but it works. Documentation is pretty good and it is registered in Maven Central. Active community with speedy bug fixing.
+
+Very poor in its error feedback, a definitive negative. Also does NOT support all basic Objects out of the box. No support for comment and empty line skipping. Nevertheless, disruptive technology at that team and much needed, given its success.
 
 ##[Super CSV](http://supercsv.sourceforge.net/)
 
