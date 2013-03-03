@@ -17,6 +17,12 @@ Design goal: _user-friendly (ie, low-maintenance for user) way of converting CSV
 ##row
 Design goal: _collecting headers and rows, while maintaining links to the original line text for later reference_
 
+Lines are read in their bare form. When headers are used, the first read line will be converted to a Header, whereas the others are all Row instances. The layer takes into account the needs for jumping to the start line, and skipping empty or comment lines. Only valid lines are offered for conversion to a Header/Row. 
+
+Whenever a line is read in the row layer, it is stored together with information on its original CSV line. This information contains two important aspects:
+* start and end of columns
+* non-printable characters made printable
+
 ##token
 Design goal: _most versatile and effective way of tokenizing CSV files, without forward reading, one symbol at a time_
 
@@ -24,10 +30,6 @@ The tokenizer is made on a state machine. The state machine gets one symbol at t
 
 ##report
 Design goal: _ability to trace back errors on a property to the original cell in the CSV line, even after the conversion process has taken place_
-
-Whenever a line is read in the row layer, it is stored together with information on its original CSV line. This information contains two important aspects:
-* start and end of columns
-* non-printable characters made printable
 
 When an error occurs, the exception can be fed with exact details on the position of the cell in the CSV line, meaning that lines can be printed showing precisely the location of the error.
 
