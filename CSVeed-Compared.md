@@ -57,4 +57,4 @@ I mainly adopted this library into my comparison because of its usage of annotat
 The error feedback of jcsv is extremely poor and its bean conversion is error-ridden. Immature technology, not suitable for usage.
 
 #Comparison matrix
-Check out the difference attributes between the afore-mentioned Java CSV libraries and CSVeed in the [Comparison Matrix](https://github.com/robert-bor/CSVeed/wiki/Comparison-of-Java-CSV-libraries).
+Check out the different attributes of the afore-mentioned Java CSV libraries and CSVeed in the [Comparison Matrix](https://github.com/robert-bor/CSVeed/wiki/Comparison-of-Java-CSV-libraries).
