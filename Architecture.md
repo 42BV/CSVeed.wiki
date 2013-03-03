@@ -20,6 +20,8 @@ Design goal: _collecting headers and rows, while maintaining links to the origin
 ##token
 Design goal: _most versatile and effective way of tokenizing CSV files, without forward reading, one symbol at a time_
 
+The tokenizer is made on a state machine. The state machine gets one symbol at the time and on the basis of its current state, it can determine its next state. The state machine is capable of saying whether tokens must be returned (ie, a cell has been read), or lines are finished. The states are fixes and cannot be configured. Most meaningful symbols (except SPACE and END-OF-FILE) can be configured. 
+
 ##report
 Design goal: _ability to trace back errors on a property to the original cell in the CSV line, even after the conversion process has taken place_
 
