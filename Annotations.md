@@ -64,6 +64,21 @@ You need to disable useHeader in @CsvFile:
 Note: it is now impossible to use ColumnNameMapping, since there is no header to supply the column names.
 
 ##Start row
+CSV files exist the contain a lot of non-essential information before the actual content starts, while not being marked as comment lines:
+
+```
+    Roses are red,
+    Violets are blue,
+    And some more of that
+    "Here";"We";"Go"
+```
+
+If you are in the lucky position that you can identify the exact start row, you could pass that information on in @CsvFile:
+
+```java
+    @CsvFile(startRow = 3)
+    public class Bean {
+```
 
 ##Skip lines
 
