@@ -18,7 +18,7 @@ Assume the following CSV:
 ```
     first name, surname, street, city, trademark
     % First a line on mr Hawking
-    'Stephen', 'Hawking', '110th Avenue', 'New York', 'History of the &#93;&quot;Universe&#93;&quot;'
+    'Stephen', 'Hawking', '110th Avenue', 'New York', 'History of the \\\'Universe\\\''
     % Then on mr Einstein
     'Albert', 'Einstein', 'Leipzigerstrasse', 'Berlin', '\'E=mc2\''
 ```
