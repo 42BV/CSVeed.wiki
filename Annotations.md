@@ -114,6 +114,28 @@ For converting Rows to Beans, this is the most important setting of @CsvFile. Th
 * **ColumnIndexMapper**; maps cells based on their column index to Bean properties
 * **ColumnNameMapper**; maps cells based on their column name (ie, header name) to Bean properties
 
+###ColumnIndexMapper
+**The default strategy to employ if none is passed.** Cells will be mapped to Bean properties by their column index. Where no instructions are passed to a property (using @CsvCell), CSVeed will take the declared order of the property and use that order to self-assemble the index.
+
+The following bean properties (assuming they have public getters and setters):
+
+```java
+    private String name;
+    private Date birthdate;
+    private Integer creditRating;
+```
+
+Will lead to the following index:
+
+```
+   0 -> name
+   1 -> birthdate
+   2 -> creditRating
+```
+
+###ColumnNameMapper
+
+
 #CsvCell
 
 #CsvIgnore
