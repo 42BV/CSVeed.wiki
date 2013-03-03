@@ -43,11 +43,13 @@ And understandably so. The library was far ahead of its time with rudimentary Be
 Very poor in its error feedback, a definitive negative. Also does NOT support all basic Objects out of the box. No support for comment and empty line skipping. Nevertheless, disruptive technology at that time and much needed, given its success.
 
 ##[Super CSV](http://supercsv.sourceforge.net/)
-I really have a soft spot for Super CSV. What the author says and does and the quality of his documentation and code, references to RFC 4180, it all fits. Super CSV is nothing, if not ambitious. 
+I really have a soft spot for Super CSV. What the author says and does and the quality of his documentation and code, references to RFC 4180, it all fits. Just have a look at the landing page and see the motivation and the author's background. Super CSV is nothing, if not ambitious. 
 
 The project is extremely well documented and releases are available in Maven Central. If you are a corporate developer, eat your heart out.
 
 Mapping must be done by column name mapping, there does not seem to be a way to do this by column index. There are no annotations and conversions to other classes have to be set manually with a disassociated mapping table (the "CellProcessor" approach). Advertisedly, Super CSV also supports deep conversions, although I haven't tried those.
+
+Personally, I do not find the interface very good. It is irksome and counter-intuitive. The CellProcessor approach is the wrong way to go about in my humble opinion.
 
 ##[jcsv](http://code.google.com/p/jcsv/)
 
