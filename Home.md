@@ -1,4 +1,1 @@
-Information on CSVeed:
-* **[Annotations](https://github.com/robert-bor/CSVeed/wiki/Annotations)**; Bean classes can be annotated with the CSVeed Annotations. CSVeed will use those annotations to parse the CSV file, convert the found tokens into lines, and convert those lines into Beans.
-* **[Architecture](https://github.com/robert-bor/CSVeed/wiki/Architecture)**; explanation of the architecture of CSVeed. Also dives into the ideas behind the library and explains some choices made.
-* **[CSVeed Compared](https://github.com/robert-bor/CSVeed/wiki/CSVeed-Compared)**; a check of six other Java CSV libraries, including a full comparison matrix of the afore-mentioned six and CSVeed.
+Check out the [project page](csveed.org)
