@@ -50,10 +50,29 @@ Design goal: _an intuitive way of defining parsing and mapping instructions dire
 
 Annotations and the declarative model are mirrored, so that everything that can be declared with annotations can also be declared programmatically and vice versa.
 
-#Design choices
-* **different quote/escape symbols**; 
-* **leading/trailing spaces**; 
-* **Spring**; 
-* **CsvWriter**; 
-* **Facade**; 
+#Design Choices
+* Tokenizer; why build the tokenizer the way you did?
+* v1.0.0; why not make a v1.0.0 immediately?
+* Spring; why use Spring?
+* Writer; why is there not a CsvWriter?
+* Architecture; why have the layering of CSV and not roll all into one layer?
+* Error feedback; what is your thing with error feedback?
+* Facade; why the Facade?
+
+##Tokenizer
+
+##v1.0.0
+I believe a version 1 must have seen some time in the trenches before it can be elevated to that position. That means people must have used it, it must have run stable in production software and in general it must have existed for some time. Software that is immediately released as version 1 is not to be trusted.
+
+I am aware that this may hamper the attraction of CSVeed, but I think the community and the prestige of the software is better served ...
+
+##Spring
+
+##Writer
+
+##Architecture
+
+##Error feedback
+
+##Facade
 
