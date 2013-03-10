@@ -1,1 +1,1 @@
-Check out the [project page](csveed.org)
+Check out the [project page](http://csveed.org)
