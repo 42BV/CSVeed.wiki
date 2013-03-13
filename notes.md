@@ -1,24 +1,15 @@
 ```java
-public class CharsetConverter extends AbstractConverter<Charset> {
+public class BeanSimpleConverter extends AbstractConverter<BeanSimple> {
 
     @Override
-    public Charset fromString(String text) throws Exception {
-        if (text != null && !text.equals("")) {
-            return Charset.forName(text);
-        } else {
-            return null;
-        }
+    public BeanSimple fromString(String text) throws Exception {
+        return new BeanSimple(text);
     }
 
     @Override
     public String infoOnType() {
         return getType(Charset.class);
     }
-
-//    @Override
-//    public String toString(Charset value) throws Exception {
-//        return value != null ? value.name() : "";
-//    }
 
 }
 ```
