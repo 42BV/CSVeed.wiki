@@ -7,8 +7,8 @@ public class BeanSimpleConverter extends AbstractConverter<BeanSimple> {
     }
 
     @Override
-    public String infoOnType() {
-        return getType(Charset.class);
+    public Class getType() {
+        return BeanSimple.class;
     }
 
 }
