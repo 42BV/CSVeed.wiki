@@ -15,6 +15,6 @@
     mvn clean deploy -P sonatype-oss-release
 ```
 
-5. Log in to Sonatype, find the repository and "Close" it
+5. Log in to Sonatype (https://oss.sonatype.org), find the repository and "Close" it
 
 6. "Release" the repository
