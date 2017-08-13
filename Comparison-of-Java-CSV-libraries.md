@@ -21,7 +21,7 @@
 </tr>
 <tr>
 <td align=center>- Maven Central entry</td>
-<td align=center>no</td>
+<td align=center>yes</td>
 <td align=center>yes</td>
 <td align=center>yes</td>
 <td align=center>yes</td>
@@ -31,7 +31,7 @@
 </tr>
 <tr>
 <td align=center>- Source in Maven</td>
-<td align=center>N/A</td>
+<td align=center>yes</td>
 <td align=center>no</td>
 <td align=center>no</td>
 <td align=center>yes</td>
@@ -41,7 +41,7 @@
 </tr>
 <tr>
 <td align=center>- Dependencies</td>
-<td align=center>Commons IO, H2</td>
+<td align=center>none</td>
 <td align=center>JDOM, JExcelapi</td>
 <td align=center>none</td>
 <td align=center>none</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align=center>- Version</td>
-<td align=center>1.3</td>
+<td align=center>1.4</td>
 <td align=center>3.1.1</td>
 <td align=center>2.0.0</td>
 <td align=center>2.3</td>
@@ -70,7 +70,7 @@
 <td align=center>0.2.2</td>
 </tr>
 <tr>
-<td align=center>09-May-2016</td>
+<td align=center>24-May-2016</td>
 <td align=center>30-Nov-2013</td>
 <td align=center>28-May-2008</td>
 <td align=center>20-Feb-2008</td>
