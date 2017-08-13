@@ -66,7 +66,7 @@
 <td align=center>2.0.0</td>
 <td align=center>4.0</td>
 <td align=center>2.0.1</td>
-<td align=center>1.4.0</td>
+<td align=center>2.4.0</td>
 <td align=center>0.2.2</td>
 </tr>
 <tr>
@@ -76,7 +76,7 @@
 <td align=center>20-Feb-2008</td>
 <td align=center>12-Aug-2017</td>
 <td align=center>8-Dec-2012</td>
-<td align=center>27-Feb-2012</td>
+<td align=center>29-Oct-2015</td>
 <td align=center>2-Mar-2013</td>
 </tr>
 <tr>
