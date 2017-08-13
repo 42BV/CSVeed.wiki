@@ -70,8 +70,8 @@
 <td align=center>0.2.2</td>
 </tr>
 <tr>
+<td align=center>- Last Release</td>
 <td align=center>24-May-2016</td>
-<td align=center>30-Nov-2013</td>
 <td align=center>28-May-2008</td>
 <td align=center>20-Feb-2008</td>
 <td align=center>12-Aug-2017</td>
