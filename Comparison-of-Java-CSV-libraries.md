@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align=center>- RFC 4180</td>
-<td align=center>not mentioned</td>
+<td align=center>Format Enum</td>
 <td align=center>not mentioned</td>
 <td align=center>not mentioned</td>
 <td align=center>not mentioned</td>
@@ -461,7 +461,7 @@
 </tr>
 <tr>
 <td align=center>- JavaDoc</td>
-<td align=center>no</td>
+<td align=center>yes</td>
 <td align=center>yes</td>
 <td align=center>no</td>
 <td align=center>yes</td>
