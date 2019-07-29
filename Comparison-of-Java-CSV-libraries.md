@@ -424,7 +424,7 @@
 <td align=center>Format Enum</td>
 <td align=center>not mentioned</td>
 <td align=center>not mentioned</td>
-<td align=center>not mentioned</td>
+<td align=center>RFC4180Parser</td>
 <td align=center>yes</td>
 <td align=center>yes</td>
 <td align=center>no</td>
